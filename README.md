@@ -96,7 +96,7 @@ I prefer understanding how things work under the hood instead of just learning h
 
 ### 🤝 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C3BFF?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://maniportfolio12.netlify.app](https://mani-portfolio-mu-dun.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C3BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maniportfolio12.netlify.app](https://mani-portfolio-mu-dun.vercel.app/))
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mani-ratna-a8b419346)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maniratnamm2)
 
