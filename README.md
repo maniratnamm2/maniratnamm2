@@ -95,7 +95,7 @@ An AI-powered job search project exploring intelligent ways to discover, organis
 
 A cross-platform AI-powered meeting recorder built with React Native, Expo and TypeScript.
 
-**React Native • Expo • TypeScript • Groq Whisper • Gemini **
+React Native • Expo • TypeScript • Groq Whisper • Gemini 
 
 - Built a cross-platform meeting recorder with live waveform visualization, pause/resume controls, audio playback and local file storage.
 - Integrated Groq Whisper and Google Gemini APIs for speech-to-text transcription, timestamped segments, AI-generated summaries and action-item extraction.
