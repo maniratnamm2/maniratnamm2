@@ -1,105 +1,137 @@
 # Hey, I'm Mani Ratna 👋
 
-### Building interfaces. Understanding systems. Exploring what's next.
+### Full-Stack Engineer | Building Scalable Applications | Exploring AI Engineering
 
-I'm a Frontend Engineer & Technical Engineering Manager at **HDFC Bank**, passionate about building applications that are fast, scalable, and meaningful.
+I'm a **Full-Stack Engineer and Technical Engineering Manager at HDFC Bank**, building scalable applications and digital banking experiences.
 
-My journey started with frontend development — building interfaces and solving user experience problems. Over time, curiosity pushed me deeper into backend engineering, databases, system design, and distributed systems.
+My engineering experience spans frontend development, backend services, API architecture, database integration and application security. I work with React, React Native, TypeScript, Node.js and Java, with a focus on building reliable, secure and performant applications.
 
-Now I'm exploring **LLMs, Retrieval-Augmented Generation (RAG), and AI-powered applications** to understand how the next generation of software is built.
+Some of the engineering initiatives I've worked on include:
+- **34 sensitive PII fields secured** through a centralized PII Protection Framework.
+- **30% reduction in app loading time** through performance optimisation.
+- **35% improvement in screen-rendering performance** through Redux optimisation.
+- **90% WCAG 2.2-aligned accessibility coverage** across banking journeys.
+- **30% reduction in KYC operational overhead** through LLM-powered automation.
 
-I believe great engineers don't stop at knowing a stack. They keep evolving.
+I enjoy understanding how systems work under the hood — from frontend rendering and backend business logic to database internals, caching and distributed systems.
+
+I'm also exploring **LLMs, Retrieval-Augmented Generation (RAG) and AI-powered applications**.
 
 ---
 
-### 🧭 What I'm Exploring
+### 🧭 What I Work On
 
 | Area | Focus |
 |---|---|
-| 🎨 Frontend | React, React Native, TypeScript, UI architecture |
-| ⚙️ Backend | Node.js, Express.js, REST APIs, authentication |
-| 🗄️ Databases | MongoDB, SQL fundamentals, indexing, data modeling |
-| 🏗️ Engineering | System design, performance, scalability, clean architecture |
-| 🤖 AI Engineering | LLMs, RAG, embeddings, vector search — currently learning |
+| 🎨 Frontend Engineering | React, React Native, TypeScript, Redux, UI architecture |
+| ⚙️ Backend Engineering | Node.js, Express.js, Java, Spring MVC, REST APIs |
+| 🗄️ Databases & Storage | MongoDB, PostgreSQL, MySQL, DynamoDB, Firebase |
+| 🔐 Security Engineering | PII masking, authentication, authorization, secure APIs |
+| 🏗️ System Engineering | Caching, indexing, performance, scalability, system design |
+| 🤖 AI Engineering | LLM integration, prompt engineering, RAG, embeddings |
 
 ---
+
 ## ⚡ Technologies & Engineering
 
 **01 — Frontend Engineering**
 
-`React` · `React Native` · `TypeScript` · `JavaScript` · `Redux Toolkit` · `HTML5` · `CSS3`
+`React.js` · `React Native` · `TypeScript` · `JavaScript` · `Redux Toolkit` · `Redux Saga` · `Context API` · `HTML5` · `CSS3`
 
-**02 — Backend & Data**
+**02 — Backend Engineering**
 
-`Node.js` · `Express.js` · `MongoDB` · `REST APIs` · `Authentication`
+`Node.js` · `Express.js` · `Java` · `Spring MVC` · `REST APIs` · `Authentication` · `Reactive & Asynchronous Processing`
 
-**03 — Engineering & Systems**
+**03 — Databases & Caching**
 
-`Git` · `GitHub` · `VS Code` · `System Design` · `Performance Optimization`
+`MongoDB` · `PostgreSQL` · `MySQL` · `DynamoDB` · `Firebase` · `Redis` · `Local JVM Caching` · `Indexing` · `SQL Query Optimization`
 
-**04 — Currently Exploring 🌱**
+**04 — Mobile & UI Engineering**
 
-`LLMs` · `RAG` · `Embeddings` · `Vector Databases` · `AI Engineering`
+`Expo` · `React Navigation` · `Tailwind CSS` · `NativeWind` · `Responsive Design` · `Reusable Components` · `TalkBack` · `VoiceOver`
 
-*Always learning. Always building. Always going deeper.*
----
+**05 — Performance & Security**
 
-### 🚀 Things I've Built
+`React Native Profiler` · `Rendering Optimization` · `State Optimization` · `PII Protection` · `Checkmarx SAST`
 
-**01. BapuBalance — Personal Finance Dashboard**
+**06 — AI & Emerging Technologies**
 
-A full-stack personal finance application designed to manage income, expenses, subscriptions, and savings.
+`LLM API Integration` · `OpenAI API` · `Prompt Engineering` · `AI Response Handling` · `Streaming Responses` · `RAG (Exploring)`
 
-- React + TypeScript frontend.
-- Redux Toolkit for state management.
-- Node.js + Express backend.
-- MongoDB for data persistence.
-- Authentication and protected REST APIs.
+**07 — Developer Tools**
 
-[→ Explore BapuBalance](https://github.com/maniratnamm2/BapuBalance)
-
-**02. AI Job Search**
-
-An AI-powered job search project exploring smarter ways to discover and organize relevant job opportunities.
-
-[→ Explore my repositories](https://github.com/maniratnamm2?tab=repositories)
+`Git` · `GitHub` · `VS Code` · `Postman` · `Jira` · `Xcode`
 
 ---
 
-### 💼 What I Do
+## 🚀 Things I've Built
 
-**Technical Engineering Manager — HDFC Bank**
+### 01. BapuBalance — Personal Finance Dashboard
 
-Working on large-scale React Native mobile banking experiences.
+A full-stack personal finance application for managing income, expenses, subscriptions and savings.
 
-- Frontend engineering and application architecture.
-- Performance optimization and application loading improvements.
-- Accessibility across banking journeys.
-- Secure coding and code-quality improvements.
-- Mentoring engineers and driving frontend engineering practices.
+**Tech Stack:** React · TypeScript · Redux Toolkit · Node.js · Express.js · MongoDB
+
+- Built a responsive finance dashboard with reusable React components.
+- Centralised frontend state management using Redux Toolkit.
+- Developed backend REST APIs using Node.js and Express.
+- Integrated MongoDB for persistent, user-specific transaction data.
+- Implemented authentication, protected routes and transaction CRUD operations.
+- Added backend validation and security controls for authenticated transactions.
+
+🔗 [Explore BapuBalance on GitHub](https://github.com/maniratnamm2/BapuBalance)
+
+### 02. AI Job Search
+
+An AI-powered job search project exploring intelligent ways to discover, organise and evaluate relevant job opportunities.
+
+- Exploring AI-assisted job discovery and job relevance.
+- Building workflows to improve job search efficiency.
+
+🔗 [Explore my GitHub repositories](https://github.com/maniratnamm2?tab=repositories)
 
 ---
 
-### 🌱 The Learning Curve Never Ends
+## 💼 Professional Experience
+
+### Full-Stack Engineering & Technical Leadership — HDFC Bank
+
+Working on HDFC Bank's flagship mobile banking platform, contributing across frontend applications, backend services, security initiatives and engineering delivery.
+
+**Key engineering contributions:**
+
+- Architected and led a centralized PII Protection Framework securing **34 sensitive customer-data fields**, with backend masking, field-level reveal authorization and audit logging.
+- Developed secure pre-login account retrieval workflows using device-to-user mapping, database lookups and backend token generation.
+- Developed an LLM-powered KYC automation layer, reducing operational overhead by **30%**.
+- Led a **12+ member engineering team** to achieve **90% WCAG 2.2-aligned accessibility coverage**.
+- Improved application loading time by **30%** and screen-rendering performance by **35%** through React Native and Redux optimisation.
+- Worked across frontend, backend services, REST API integrations and multiple banking modules.
+- Mentored engineers, drove code quality practices and supported CI/CD and release readiness.
+
+---
+
+## 🌱 Currently Exploring
+
+I believe understanding engineering fundamentals is just as important as knowing frameworks.
 
 Currently spending time understanding:
 
-- How databases work internally — indexing, storage engines, write paths.
-- Backend architecture — stateless services, API design, authentication.
-- System design — scalability, reliability, caching and distributed systems.
-- LLMs — how language models work and how applications use them.
-- RAG — embeddings, retrieval pipelines, vector databases and contextual generation.
+- **Database internals:** Indexing, storage engines, write paths and query optimisation.
+- **Backend architecture:** Stateless services, API design, authentication and service communication.
+- **System design:** Scalability, reliability, caching and distributed systems.
+- **AI engineering:** LLM architecture, inference, prompt engineering and API integration.
+- **RAG systems:** Embeddings, retrieval pipelines, vector databases and contextual generation.
 
-I prefer understanding how things work under the hood instead of just learning how to use a library.
+I prefer understanding how things work under the hood rather than simply learning how to use a library.
 
 ---
 
-### 🤝 Let's Connect
+## 🤝 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C3BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mani-portfolio-mu-dun.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C3BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maniportfolio12.netlify.app/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mani-ratna-a8b419346)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maniratnamm2)
 
-**Build → Learn → Understand → Improve → Repeat.**
+**Build → Learn → Understand → Engineer → Improve.**
