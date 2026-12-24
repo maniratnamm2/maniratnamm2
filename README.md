@@ -90,6 +90,19 @@ An AI-powered job search project exploring intelligent ways to discover, organis
 
 🔗 [Explore my GitHub repositories](https://github.com/maniratnamm2?tab=repositories)
 
+
+### Awaaz — AI Voice Meeting Notes
+
+A cross-platform AI-powered meeting recorder built with React Native, Expo and TypeScript.
+
+**React Native • Expo • TypeScript • Groq Whisper • Gemini | [GitHub Repository](https://github.com/maniratnamm2/Awaaz-Voice-Meeting-Notes)**
+
+- Built a cross-platform meeting recorder with live waveform visualization, pause/resume controls, audio playback and local file storage.
+- Integrated Groq Whisper and Google Gemini APIs for speech-to-text transcription, timestamped segments, AI-generated summaries and action-item extraction.
+- Developed editable Notes, Transcript and Summary views with meeting search, Markdown/text export, AsyncStorage persistence and SecureStore-based API key management.
+- 
+[Explore my [GitHub Repository](https://github.com/maniratnamm2/Awaaz-Voice-Meeting-Notes)
+
 ---
 
 ## 💼 Professional Experience
