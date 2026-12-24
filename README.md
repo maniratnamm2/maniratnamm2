@@ -128,7 +128,7 @@ I prefer understanding how things work under the hood rather than simply learnin
 
 ## 🤝 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C3BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maniportfolio12.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C3BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](maniratnafullstack.vercel.app)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mani-ratna-a8b419346)
 
